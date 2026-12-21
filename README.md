@@ -42,3 +42,7 @@ Before self-hosting any third-party game, check the exact repository licence and
 ## Browser support
 
 Modern Chrome, Edge, Firefox and Safari. Some games require WebGL/WebAssembly or a keyboard and mouse. A few third-party games may not be optimised for phones.
+
+## Test
+
+Run the dependency-free catalogue tests with `npm test`. The test command requires Node.js 18 or newer.
