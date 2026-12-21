@@ -1,0 +1,7 @@
+{
+  "name": "nightshift-arcade",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
