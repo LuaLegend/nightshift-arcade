@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0d12"><meta name="description" content="NightShift Arcade — discover and play real browser games.">
+  <title>NightShift Arcade — Play after dark</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="NightShift Arcade home"><span class="brand-mark">N</span><span>NIGHTSHIFT <b>ARCADE</b></span></a>
+    <nav class="main-nav"><a class="active" href="#discover">Discover</a><a href="#genres">Genres</a><a href="#about">About</a></nav>
+    <div class="top-actions"><button class="icon-button" id="savedToggle" aria-label="Show saved games" title="Saved games">♡</button><a class="submit-link" href="#about">About the project</a></div>
+  </header>
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR AFTER-HOURS GAME LIBRARY</div>
+        <h1>Find your next<br><em>late-night</em> obsession.</h1>
+        <p>A hand-picked library of real browser games. No fake game counts, no recycled templates — just games worth opening.</p>
+        <div class="hero-actions"><a class="primary-button" href="#library">Explore the library <span>↗</span></a><span class="hero-note">Curated for desktop and mobile browsers</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract neon arcade artwork" role="img">
+        <div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-core"></div>
+        <div class="art-label label-top">NS / 001</div><div class="art-label label-bottom">PLAY BEYOND MIDNIGHT</div>
+        <div class="art-chip">EST. 2026</div>
+      </div>
+    </section>
+    <section class="feature-strip"><div><span class="strip-number">01</span><span><b>Real games</b><small>Developer-made titles and established browser projects</small></span></div><div><span class="strip-number">02</span><span><b>One library</b><small>Search, filter and save your favourites</small></span></div><div><span class="strip-number">03</span><span><b>Clear credits</b><small>Every external game links back to its creator</small></span></div></section>
+    <section class="library-section" id="library">
+      <div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>Explore the library</h2></div><div class="library-count" id="libraryCount">Loading games</div></div>
+      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games, genres, or tags…" autocomplete="off"></label><select id="sortSelect" aria-label="Sort games"><option value="featured">Featured first</option><option value="az">Name A–Z</option><option value="genre">Genre</option></select></div>
+      <div class="genre-row" id="genres"><button class="genre-chip selected" data-genre="All">All games</button><button class="genre-chip" data-genre="Racing">Racing</button><button class="genre-chip" data-genre="Survival">Survival</button><button class="genre-chip" data-genre="FPS / Action">FPS / Action</button><button class="genre-chip" data-genre="Open-world">Open-world</button><button class="genre-chip" data-genre="Simulation">Simulation</button><button class="genre-chip" data-genre="Horror">Horror</button><button class="genre-chip" data-genre="Platformers">Platformers</button><button class="genre-chip" data-genre="Strategy">Strategy</button><button class="genre-chip" data-genre="Sports">Sports</button><button class="genre-chip" data-genre="Puzzle">Puzzle</button><button class="genre-chip" data-genre="Multiplayer">Multiplayer</button></div>
+      <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><div class="empty-icon">⌕</div><h3>No games found</h3><p>Try another title or choose a different genre.</p><button class="text-button" id="clearFilters">Clear filters</button></div>
+    </section>
+    <section class="about-section" id="about"><div><div class="eyebrow">BUILT FOR PLAYERS</div><h2>A better front door<br>to browser gaming.</h2></div><div class="about-copy"><p>NightShift Arcade is a discovery and launch hub. Games listed here are created and maintained by their respective developers. Some open in the NightShift player frame when supported; others launch on the developer’s own website to preserve compatibility and respect their hosting rules.</p><p>NightShift Arcade does not claim ownership of third-party games, names, artwork or code. Credits and licence information are available on each game’s source page.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">N</span><span>NIGHTSHIFT <b>ARCADE</b></span></a><span>© 2026 NightShift Arcade · Original site design and code reserved.</span><a href="COPYRIGHT.md">Copyright & credits</a></footer>
+  <script src="games.js"></script><script src="app.js"></script>
+</body></html>
