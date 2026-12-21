@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d16">
+<title>NightShift Arcade — Browser Game Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="NightShift Arcade home"><span class="brand-mark">N</span><span>NIGHTSHIFT<span class="brand-sub">ARCADE</span></span></a>
+    <div class="side-label">DISCOVER</div>
+    <button class="nav active" data-filter="All"><span>⌂</span> Home</button>
+    <button class="nav" data-filter="Driving simulators"><span>▣</span> Driving</button>
+    <button class="nav" data-filter="Survival"><span>⌁</span> Survival</button>
+    <button class="nav" data-filter="Police and emergency"><span>◈</span> Emergency</button>
+    <button class="nav" data-filter="Flight simulators"><span>✈</span> Flight</button>
+    <button class="nav" data-filter="FPS and action"><span>◎</span> FPS & Action</button>
+    <button class="nav" data-filter="Open-world games"><span>◇</span> Open world</button>
+    <button class="nav" data-filter="Sports"><span>⚽</span> Sports</button>
+    <button class="nav" data-filter="Strategy"><span>▦</span> Strategy</button>
+    <div class="side-bottom"><div class="online-dot"></div><span>LOCAL ARCADE READY</span><small>v1.0 · No account required</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="crumb">LIBRARY <span>/</span> <b id="crumbName">HOME</b></div><div class="top-actions"><span class="status"><i></i> ALL SYSTEMS READY</span><button class="icon-btn" id="favoritesOnly" title="Show favourites">♡</button></div></header>
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL GAME UNIVERSE</div>
+        <h1>PLAY BEYOND<br><em>THE ORDINARY.</em></h1>
+        <p>Pick a world. Learn the controls. Beat your best score.<br>Instant browser games — no downloads, no sign-up.</p>
+        <button class="primary-btn" id="featuredPlay">PLAY FEATURED <span>↗</span></button>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet"></div><div class="hero-cross">+</div><div class="hero-tag">N° 001<br><b>THE ARCADE</b></div><div class="hero-stat"><b>50</b><span>GAME MODES</span></div></div>
+    </section>
+    <section class="toolbar"><div><div class="section-kicker">THE COLLECTION</div><h2 id="sectionTitle">Explore the library</h2></div><div class="tools"><div class="search-wrap"><span>⌕</span><input id="search" placeholder="Search games..." autocomplete="off"></div><select id="sort"><option value="featured">Featured</option><option value="az">Name A–Z</option><option value="category">Category</option></select></div></section>
+    <div class="chips" id="chips"></div>
+    <section class="game-grid" id="gameGrid" aria-live="polite"></section>
+    <footer><span>NIGHTSHIFT ARCADE</span><span>Built for the browser · Progress saved on this device</span></footer>
+  </main>
+</div>
+<div class="modal hidden" id="gameModal" role="dialog" aria-modal="true" aria-label="Game player">
+  <div class="modal-panel"><div class="modal-head"><div><div class="section-kicker" id="gameCategory">ARCADE MODE</div><h2 id="gameTitle">Game title</h2></div><div class="modal-actions"><button class="small-btn" id="restart">↻ Restart</button><button class="close-btn" id="close">✕</button></div></div>
+    <div class="game-stage"><canvas id="gameCanvas" width="960" height="540"></canvas><div class="game-overlay" id="gameOverlay"><div class="overlay-card"><div class="overlay-kicker">READY WHEN YOU ARE</div><h3 id="overlayTitle">Start your run</h3><p id="overlayText">Use the controls to play.</p><button class="primary-btn" id="startGame">START GAME <span>→</span></button></div></div></div>
+    <div class="game-info"><div><b>CONTROLS</b><span id="controlsText">WASD / Arrow keys · Space</span></div><div><b>YOUR BEST</b><span id="bestScore">0</span></div><div><b>SESSION SCORE</b><span id="currentScore">0</span></div></div>
+  </div>
+</div>
+<script src="games.js"></script><script src="app.js"></script>
+</body></html>
